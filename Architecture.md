@@ -1,6 +1,6 @@
 # Architecture
 
-Diagram: [docs/architecture.drawio](https://github.com/thangaduraiponnusamy/MyAppsUptime/blob/main/docs/architecture.drawio) (open in [draw.io](https://app.diagrams.net)).
+Diagram: [docs/architecture.drawio](https://github.com/thangaduraiponnusamy/AppsWatch/blob/main/docs/architecture.drawio) (open in [draw.io](https://app.diagrams.net)).
 
 | Part | What it does |
 |---|---|
