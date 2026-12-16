@@ -1,6 +1,6 @@
-<img src="logo-full.svg" alt="AppsWatch" width="352" />
+<img src="logo-full.svg" alt="OpsWatch" width="352" />
 
-# AppsWatch Wiki
+# OpsWatch Wiki
 
 Self-hosted uptime monitoring: checks, incidents, alerts, status pages and SLA.
 
@@ -20,4 +20,4 @@ Self-hosted uptime monitoring: checks, incidents, alerts, status pages and SLA.
 |---|---|
 | ![Monitor details](images/ui-monitor.png) | ![Public status page](images/ui-status.png) |
 
-Full guide: [docs/USAGE.md](https://github.com/thangaduraiponnusamy/AppsWatch/blob/main/docs/USAGE.md)
+Full guide: [docs/USAGE.md](https://github.com/thangaduraiponnusamy/OpsWatch/blob/main/docs/USAGE.md)

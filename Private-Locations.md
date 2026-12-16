@@ -18,11 +18,11 @@ Example used on this page:
 3. Run the probe on the lab server:
 
 ```bash
-docker run -d --name appswatch-probe --restart unless-stopped --network host \
+docker run -d --name opswatch-probe --restart unless-stopped --network host \
   --sysctl net.ipv4.ping_group_range="0 2147483647" \
   -e SERVER_URL=https://uptime.example.com \
   -e PROBE_TOKEN='<probe-token>' \
-  ghcr.io/thangaduraiponnusamy/appswatch-probe:latest
+  ghcr.io/thangaduraiponnusamy/opswatch-probe:latest
 ```
 
 The location shows **Online** within a few seconds.
@@ -58,7 +58,7 @@ If the probe runs on the same server it checks, it cannot report that server as 
 | Problem | Fix |
 |---|---|
 | All Ping monitors DOWN "No ICMP reply (... Operation not permitted)" | Older Docker: start the probe with `--sysctl net.ipv4.ping_group_range="0 2147483647"`, or update to the latest probe image |
-| Location stays **Offline** | Check `SERVER_URL` (must be `https://...`) and the token: `docker logs appswatch-probe` |
+| Location stays **Offline** | Check `SERVER_URL` (must be `https://...`) and the token: `docker logs opswatch-probe` |
 | Device not reachable | Use `--network host` |
 
 Security: the probe uses HTTPS and a token. The server stores only a hash of the token. **New token** stops the old probe at once.
